@@ -9,7 +9,7 @@
     <NoWarn>$(NoWarn);CA1707;CA1515;CS1591</NoWarn>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="xunit.v3" Version="4.0.3" />
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
     <PackageReference Include="SoundFingerprinting" Version="17.4.0" />
   </ItemGroup>
   <ItemGroup>
